@@ -1,0 +1,14 @@
+<employees>
+  <employee>
+    <id>101</id>
+    <name>deric</name>
+    <department>web Development</department>
+    <salary>25000</salary>
+  </employee>
+  <employee>
+    <id>102</id>
+    <name>dennis</name>
+    <department>WED Design</department>
+    <salary>35000</salary>
+  </employee>
+</employees>
